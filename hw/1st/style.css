@@ -24,14 +24,8 @@ form {
 input, select, textarea {
     padding: 5px;
     margin: 5px;
+    
 }
 
-input[type="submit"] {
-    background-color: green;
-    color: white;
-}
 
-input[type="reset"] {
-    background-color: red;
-    color: white;
-}
+

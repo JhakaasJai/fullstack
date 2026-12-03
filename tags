@@ -1,0 +1,25 @@
+html:
+h {num}: used to specify headings with specific num importance.
+div: used to apply style or contain a section of html code.
+span: used to apply style or contain a part of para of html code tag.
+bold: to change style to bold.
+u: underline the text
+
+
+
+css:
+
+text indent: used to indext the paragraph only the first line.
+word spaceing: used to add space between words
+line height: used to change height between lines of paragraph
+letter spacing: used to change space between letters.
+font weight: used to change font stroke level.
+font family: used to change font of the text.
+font style (italic etc): to change para style.
+text decoration line (underline, overline and line through): to make variable line on words.
+text decoration style (dotted): change line style.
+text decoration color: change line color.
+text decoration thickness: change the thickness of the line.
+
+
+
