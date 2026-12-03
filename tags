@@ -7,8 +7,16 @@ u: underline the text
 
 
 
+
 css:
 
+backgound-color: change bg color.
+border-radius: corner raidus.
+border(px, style, color): change element border.
+width: change width
+height: change height
+margin:
+padding
 text indent: used to indext the paragraph only the first line.
 word spaceing: used to add space between words
 line height: used to change height between lines of paragraph
@@ -20,6 +28,14 @@ text decoration line (underline, overline and line through): to make variable li
 text decoration style (dotted): change line style.
 text decoration color: change line color.
 text decoration thickness: change the thickness of the line.
+text decoration (none) : to remove all decorations on text.
+font size: to change the size of the font.
+text transform(uppercase, lowercase, capital): used to change the text type permanelty inside text.
+
+hover effect:
+used using selector:hover
+
+
 
 
 

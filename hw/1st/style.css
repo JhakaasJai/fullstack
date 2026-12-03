@@ -27,5 +27,20 @@ input, select, textarea {
     
 }
 
+.empty-box {
+    border: 10px solid grey;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    transition: transform 0.2s ease-out;
+}
+
+.empty-box:hover {
+    background-color: red;
+    border-radius: 50%;
+    scale: 1.5;
+    transform: scale(1.03);
+}
+
 
 
